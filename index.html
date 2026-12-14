@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE NATURALS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="logo">LUMIÈRE NATURALS</a>
+      <a href="#order" class="btn">اطلبي الآن</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>بشرة نضرة ومشرقة من أول استخدام</h1>
+      <p>
+        سيروم الإشراقة الطبيعية + كريم الترطيب المكثف من LUMIÈRE. تركيبة غنية بمضادات الأكسدة ومستخلصات الطبيعة لتغذية عميقة تدوم طوال اليوم.
+      </p>
+      <a href="#order" class="btn">اطلبي العرض الآن - 520 ج.م</a>
+    </div>
+    <div>
+      <img src="1.jpeg" alt="مجموعة لوميير للعناية بالبشرة" />
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <h2>مميزات المنتج</h2>
+    <img src="2.jpeg" alt="قوام السيروم الطبيعي" class="feature-img" />
+    <div class="grid-3">
+      <div class="card">
+        <h3>ترطيب عميق وحماية</h3>
+        <p>يمنح بشرتكِ رطوبة مكثفة فورية تحميها من الجفاف والعوامل الخارجية طوال اليوم.</p>
+      </div>
+      <div class="card">
+        <h3>نضارة وتوحيد للون</h3>
+        <p>يساعد السيروم على تقليل البقع الداكنة واستعادة الإشراقة الطبيعية بلطف وبأمان.</p>
+      </div>
+      <div class="card">
+        <h3>قوام خفيف سريع الامتصاص</h3>
+        <p>يمتصه الجلد في ثوانٍ دون ترك أي ملمس دهني ومناسب للاستخدام اليومي.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <h2>آراء العملاء</h2>
+    <div class="review-top">
+      <img src="3.jpeg" alt="نضارة البشرة بعد الاستخدام" />
+      <div>
+        <h3>نتائج ترضي عملاءنا يومياً</h3>
+        <p>تجارب حقيقية لعملاء جربوا مجموعة LUMIÈRE ولاحظوا فرقاً في الترطيب والنعومة.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <p>"بجد السيروم ممتاز! بقالي أسبوعين بستخدمه مع الكريم والفرق واضح في النضارة والترطيب."</p>
+        <h3>مروة أحمد</h3>
+      </div>
+      <div class="card">
+        <p>"خفيف جداً ومبيسبش أي ملمس دهني، وبشرتي مرتاحة عليه جداً."</p>
+        <h3>نهى صلاح</h3>
+      </div>
+      <div class="card">
+        <p>"التوصيل سريع والمنتج تغليفه مرتب والنتيجة ظهرت من أول كام يوم."</p>
+        <h3>ياسمين محمد</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <h2>اطلبي الآن</h2>
+    <div class="form-box">
+      <form id="orderForm">
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input type="text" id="name" required placeholder="اكتبي اسمك" />
+        </div>
+        <div class="field">
+          <label for="phone">رقم الهاتف</label>
+          <input type="tel" id="phone" required placeholder="01xxxxxxxxx" />
+        </div>
+        <div class="field">
+          <label for="quantity">الكمية</label>
+          <select id="quantity">
+            <option value="1">مجموعة واحدة - 520 ج.م</option>
+            <option value="2">مجموعتان - 950 ج.م</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="address">العنوان</label>
+          <textarea id="address" rows="3" required placeholder="المحافظة والمنطقة والعنوان"></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">إرسال الطلب</button>
+        <div id="msg" class="msg">تم إرسال طلبك بنجاح!</div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    جميع الحقوق محفوظة &copy; 2026 LUMIÈRE NATURALS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
